@@ -110,7 +110,7 @@ export default function Gallery({ index = 3 }) {
         </div>
 
         {/* Кнопка снизу справа */}
-        <div className="gallery-btn mt-8 sm:mt-20 flex justify-end">
+        <div className="gallery-btn mt-8 sm:mt-10 flex justify-end">
           <a
             href={CONTACTS?.bookingUrl || '#'}
             target="_blank"
