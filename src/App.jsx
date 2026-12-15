@@ -28,7 +28,7 @@ export default function App() {
         {/* <About        index={4}/> */}
         <FAQ          index={5}/>
         <Location     index={6}/>
-        {/* <Gallery      index={8}/> */}
+        <Gallery      index={7}/>
       </main>
       <Footer />
     </div>
